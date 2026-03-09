@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+
+.gallery-section .swiper-pagination {
+  position: relative;
+  margin-top: 20px;
+}
+
+.gallery-section .swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background-color: #7997ff; 
+  opacity: 1;
+  transition: all 0.3s ease;
+  border-radius: 50%;
+}
+
+.gallery-section .swiper-pagination-bullet-active {
+  width: 24px; 
+  background-color: #4466FF;
+  border-radius: 4px;
+}
